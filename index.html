@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://kit.fontawesome.com/81fb85c729.js" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="./style.css">
+    <title>Document</title>
+</head>
+<body>
+    <!--Header Section-->
+    <header class="md:mx-14 md:py-4 py-2 px-2">
+        <nav class="container mx-auto flex items-center justify-between">
+            <div class="flex items-center gap-2">
+                <img src="./images/logo.png" alt="logo" class="w-20 md:w-30">
+                <p class="text-xs md:text-lg">A Mark Cuban Company
+           <br> AI-based Financial Market News Aggregator</p>
+            </div>
+
+            <div class="flex items-center gap-3 md:gap-5">
+               <a href="./pages.html">
+                 <button class="text-[#FFFFFF] bg-[#5677AC] text-lg md:text-2xl px-2 md:px-2.5 md:py-1.5 py-1 rounded-md font-bold hover:scale-105 hover:translate-y-1 duration-300 transition-all cursor-pointer hover:bg-[#3a69b4]">Personalize News </button>
+               </a>
+                <div class="text-[#5677AC] bg-[#5677AC26] text-lg md:text-2xl font-bold rounded-full size-11 flex items-center justify-center hover:scale-105 hover:translate-y-1 duration-300 transition-all cursor-pointer">
+                    IK
+                </div>
+                <button class="bg-gray-400 size-10 rounded-full flex items-center justify-center hover:scale-105 hover:translate-y-1 duration-300 transition-all cursor-pointer hover:bg-blue-200 text-blue-700">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-7">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M21.752 15.002A9.72 9.72 0 0 1 18 15.75c-5.385 0-9.75-4.365-9.75-9.75 0-1.33.266-2.597.748-3.752A9.753 9.753 0 0 0 3 11.25C3 16.635 7.365 21 12.75 21a9.753 9.753 0 0 0 9.002-5.998Z" />
+                    </svg>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <!--Banner Section-->
+    <section class="flex flex-col items-center py-15 md:py-25 md:px-0 px-2 bg-[url(./images/banner.jpeg)] bg-no-repeat bg-cover">
+        <h1 class="text-white text-3xl md:text-7xl font-bold">tickerAI</h1>
+
+        <div class="flex items-center bg-white w-full md:w-[520px] py-2 md:py-4 rounded-md hover:ring gap-2 px-2 md:px-4 mt-2 md:mt-5">
+            <i class="fa fa-search text-gray-400"></i>
+            <input type="text" name="search" placeholder="Search any market topics..." class="w-full outline-none">
+        </div>
+
+        <p class="text-xs md:text-lg text-[#F3F3F3] mt-4 md:mt-8">There are 6 articles available for your preferences</p>
+    </section>
+
+    <!--All News Section-->
+    <section class="grid grid-cols-12 mx-auto gap-8 md:px-0 px-10 py-4 md:py-8">
+
+        <!--News Section-->
+        <section class="grid col-span-12 md:col-span-9 md:ml-10">
+           <div class="flex items-center justify-between border-b border-black md:border-b-[3px] pb-2 md:pb-4">
+             <h3 class="text-2xl md:text-5xl font-bold font-semibold text-[#333333] uppercase">All news</h3>
+             <div class="flex items-center gap-2 md:gap-4">
+                <p>Filter by:</p>
+                <h4 class="font-bold">Stocks</h4>
+                <i class="fa-solid fa-chevron-down"></i>
+             </div>
+           </div>
+
+           <h2 class="text-[#333333] text-2xl md:text-4xl font-semibold mt-2 md:mt-5 pb-2 md:pb-5">Individual Stocks</h2>
+
+          <div class="space-y-5">
+
+             <div class="individual-div">
+           <img src="./images/Rectangle 6.png" alt="" class="w-full h-44 bg-cover md:h-fit md:size-[320px]">
+           <div>
+             <div>
+                <span class="individual-tags">Dow jones</span>
+                <span class="individual-tags">Nasdaq</span>
+                <span class="individual-tags">S & P 500</span>
+            </div>
+            <div class="space-y-2 md:space-y-3">
+                <h2 class="text-lg md:text-2xl text-[#333333] mt-2 font-semibold">Nzd/usd forex technical analysis - traders will be monitoring fed for future rate hike clues</h2>
+                <p class="text-[#616161] text-xs md:text-lg">Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit officia consequat duis enim velit mollit. Exercitation veniam consequat sunt nostrud amet...</p>
+                <div class="flex items-center gap-4 md:gap-7">
+                    <p>06 September 2022</p>
+                    <p>By <span class="text-[#5677AC] font-semibold cursor-pointer">Shouvik Nath</span></p>
+                </div>
+            </div>
+           </div>
+            </div>
+
+           <div class="individual-div">
+            <img src="./images/Rectangle 7.png" class="w-full h-44 bg-cover md:h-fit md:size-[320px]">
+            <div>
+                <div>
+                <span class="individual-tags">Dow jones</span>
+                <span class="individual-tags">Nasdaq</span>
+                <span class="individual-tags">S & P 500</span>
+            </div>
+            <div class="space-y-2 md:space-y-3">
+                <h2 class="text-lg md:text-2xl text-[#333333] mt-2 font-semibold">Rupee inches 5 paise higher to 77.99 against us dollar in early trade</h2>
+                <p class="text-[#616161] text-xs md:text-lg">Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit officia consequat duis enim velit mollit. Exercitation veniam consequat sunt nostrud amet...</p>
+                <div class="flex items-center gap-4 md:gap-7">
+                    <p>06 September 2022</p>
+                    <p>By <span class="text-[#5677AC] font-semibold cursor-pointer">AMADO</span></p>
+                </div>
+            </div>
+            </div>
+           </div>
+
+            <div class="individual-div">
+            <img src="./images/Rectangle 8.png" class="w-full h-44 bg-cover md:h-fit md:size-[320px]">
+            <div>
+                <div>
+                <span class="individual-tags">wall street</span>
+                <span class="individual-tags">Analyst coverage</span>
+            </div>
+            <div class="space-y-2 md:space-y-3">
+                <h2 class="text-lg md:text-2xl text-[#333333] mt-2 font-semibold">Rupee inches 5 paise higher to 77.99 against us dollar in early trade</h2>
+                <p class="text-[#616161] text-xs md:text-lg">Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit officia consequat duis enim velit mollit. Exercitation veniam consequat sunt nostrud amet...</p>
+                <div class="flex items-center gap-4 md:gap-7">
+                    <p>06 September 2022</p>
+                    <p>By <span class="text-[#5677AC] font-semibold cursor-pointer">AMADO</span></p>
+                </div>
+            </div>
+            </div>
+           </div>
+          </div>
+
+                    <!--Stock Sector-->
+          <h2 class="text-[#333333] text-2xl md:text-4xl font-semibold mt-8 md:mt-18 pb-2 md:pb-5">Stocks Sector</h2>
+          <div class="space-y-5">
+             <div class="individual-div">
+           <img src="./images/Rectangle 6 (1).png" alt="" class="w-full h-44 bg-cover md:h-fit md:size-[320px]">
+           <div>
+             <div>
+                <span class="individual-tags">Dow jones</span>
+                <span class="individual-tags">Nasdaq</span>
+                <span class="individual-tags">S & P 500</span>
+            </div>
+            <div class="space-y-2 md:space-y-3">
+                <h2 class="text-lg md:text-2xl text-[#333333] mt-2 font-semibold">Nzd/usd forex technical analysis - traders will be monitoring fed for future rate hike clues</h2>
+                <p class="text-[#616161] text-xs md:text-lg">Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit officia consequat duis enim velit mollit. Exercitation veniam consequat sunt nostrud amet...</p>
+                <div class="flex items-center gap-4 md:gap-7">
+                    <p>06 September 2022</p>
+                    <p>By <span class="text-[#5677AC] font-semibold cursor-pointer">Shouvik Nath</span></p>
+                </div>
+            </div>
+           </div>
+            </div>
+
+           <div class="individual-div">
+            <img src="./images/Rectangle 7 (1).png" class="w-full h-44 bg-cover md:h-fit md:size-[320px]">
+            <div>
+                <div>
+                <span class="individual-tags">Dow jones</span>
+                <span class="individual-tags">Nasdaq</span>
+                <span class="individual-tags">S & P 500</span>
+            </div>
+            <div class="space-y-2 md:space-y-3">
+                <h2 class="text-lg md:text-2xl text-[#333333] mt-2 font-semibold">Rupee inches 5 paise higher to 77.99 against us dollar in early trade</h2>
+                <p class="text-[#616161] text-xs md:text-lg">Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit officia consequat duis enim velit mollit. Exercitation veniam consequat sunt nostrud amet...</p>
+                <div class="flex items-center gap-4 md:gap-7">
+                    <p>06 September 2022</p>
+                    <p>By <span class="text-[#5677AC] font-semibold cursor-pointer">AMADO</span></p>
+                </div>
+            </div>
+            </div>
+           </div>
+          </div>
+
+          <!--Stock Market Topics-->
+          <h2 class="text-[#333333] text-2xl md:text-4xl font-semibold mt-8 md:mt-18 pb-2 md:pb-5">Stock Market Topics</h2>
+          <div class="space-y-5">
+             <div class="individual-div">
+           <img src="./images/Rectangle 6 (1).png" alt="" class="w-full h-44 bg-cover md:h-fit md:size-[320px]">
+           <div>
+             <div>
+                <span class="individual-tags">Dow jones</span>
+                <span class="individual-tags">Nasdaq</span>
+                <span class="individual-tags">S & P 500</span>
+            </div>
+            <div class="space-y-2 md:space-y-3">
+                <h2 class="text-lg md:text-2xl text-[#333333] mt-2 font-semibold">Nzd/usd forex technical analysis - traders will be monitoring fed for future rate hike clues</h2>
+                <p class="text-[#616161] text-xs md:text-lg">Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit officia consequat duis enim velit mollit. Exercitation veniam consequat sunt nostrud amet...</p>
+                <div class="flex items-center gap-4 md:gap-7">
+                    <p>06 September 2022</p>
+                    <p>By <span class="text-[#5677AC] font-semibold cursor-pointer">Shouvik Nath</span></p>
+                </div>
+            </div>
+           </div>
+            </div>
+          </div>
+        </section>
+
+        <!--Featured Section-->
+        <section class="grid col-span-12 md:col-span-3 md:mr-8">
+          <div>
+             <div class="border-b border-black md:border-b-[3px] pb-2 md:pb-4">
+             <h3 class="text-2xl md:text-5xl font-bold font-semibold text-[#333333] uppercase">Featured</h3>
+           </div>
+
+           <h2 class="text-[#333333] text-2xl md:text-4xl font-semibold mt-2 md:mt-5 pb-2 md:pb-5">Daily Rundowns</h2>
+
+           <!--tag part-->
+           <div class="border border-[#F5F5F5] p-4 md:p-8 ">
+                <div class="space-y-2">
+                    <h4 class="font-semibold">Earnings:</h4>
+                    <div>
+                        <span class="earning-tags">Csan</span>
+                        <span class="earning-tags">Alya</span>
+                        <span class="earning-tags">Gato</span>
+                        <span class="earning-tags">Css</span>
+                        <span class="earning-tags">VZLA</span>
+                        <span class="earning-tags">MFH</span>
+                    </div>
+                </div>
+
+                 <div class="space-y-2">
+                    <h4 class="font-semibold">Movers:</h4>
+                    <div>
+                        <span class="earning-tags">rev</span>
+                        <span class="earning-tags">petv</span>
+                        <span class="earning-tags">rytm</span>
+                        <span class="earning-tags">srrk</span>
+                        <span class="earning-tags">vera</span>
+                        <span class="earning-tags">kzia</span>
+                        <span class="earning-tags">sym</span>
+                    </div>
+                </div>
+
+                 <div class="space-y-2">
+                    <h4 class="font-semibold">Technicals:</h4>
+                    <div>
+                        <span class="earning-tags">bearish</span>
+                        <span class="earning-tags">regn</span>
+                        <span class="earning-tags">tsla</span>
+                        <span class="earning-tags">mcd</span>
+                        <span class="earning-tags">bullish</span>
+                        <span class="earning-tags">uso</span>
+                        <span class="earning-tags">sedg</span>
+                        <span class="earning-tags">enph</span>
+                    </div>
+                </div>
+           </div>
+          </div>
+
+          <!--img part-->
+          <div class="md:mt-[-330px]">
+                <div>
+                    <img src="./images/Rectangle 182.png" alt="" class="w-full h-44 bg-cover md:h-fit">
+                    <p class="text-lg md:text-[18px] text-center p-3">Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. </p>
+                </div>
+
+                <div>
+                    <img src="./images/Rectangle 182.png" alt="" class="w-full h-44 bg-cover md:h-fit">
+                    <p class="text-lg md:text-[18px] text-center p-3">Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. </p>
+                </div>
+
+                <div>
+                    <img src="./images/Rectangle 182.png" alt="" class="w-full h-44 bg-cover md:h-fit">
+                    <p class="text-lg md:text-[18px] text-center p-3">Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. </p>
+                </div>
+          </div>
+        </section>
+    </section>
+
+    <!--Footer Section-->
+    <footer class="text-lg md:text-2xl text-center w-full text-gray-500 pb-2 font-semibold">
+        All Right Reserved by tickerAI-2025
+    </footer>
+</body>
+</html>
